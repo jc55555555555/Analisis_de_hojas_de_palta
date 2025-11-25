@@ -1,0 +1,7 @@
+---
+title: "Analisis de hojas de palta"
+author: "Grupo 4"
+format: html
+---
+
+https://docs.google.com/spreadsheets/d/1xyjBxnXMVmQhiEKYpjLzjdsgx-IuR_i8fghRkyuJXH4/edit?gid=0#gid=0
